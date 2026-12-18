@@ -5,29 +5,24 @@
 	"description": "哔哩哔哩功能增强系列",
 	"icon": "https://raw.githubusercontent.com/ClydeTime/BiliBili/main/database/icon_Avatar.png",
 	"repo": "https://github.com/ClydeTime/BiliBili",
-	"apps":
-	[
+	"apps": [
 		{
 			"id": "BiliBili.DailyBonus",
 			"name": "BiliBili.DailyBonus",
 			"author": "@MartinsKing",
 			"script": "https://raw.githubusercontent.com/ClydeTime/BiliBili/main/js/BiliBiliDailyBonus.js",
-			"descs_html":
-			[
+			"descs_html": [
 				"使用说明请见脚本备注",
 				"填写完成后记得点击此页面底端右下角的\"保存\"。"
 			],
-			"icons":
-			[
+			"icons": [
 				"https://raw.githubusercontent.com/Orz-3/mini/master/Alpha/bilibili.png",
 				"https://raw.githubusercontent.com/Orz-3/mini/master/Color/bilibili.png"
 			],
-			"keys":
-			[
+			"keys": [
 				"@bilibili_daily_bonus.Settings"
 			],
-			"settings":
-			[
+			"settings": [
 				{
 					"id": "@bilibili_daily_bonus.Settings.exec",
 					"name": "投币次数",
@@ -54,24 +49,20 @@
 			"id": "BiliBili.Modified.Setting",
 			"name": "📺 BiliBili: 👘 Modified ",
 			"author": "@MartinsKing",
-			"script": "https://raw.githubusercontent.com/ClydeTime/BiliBili/main/js/BiliBili.Modified.response.js",
-			"icons":
-			[
+			"script": "https://raw.githubusercontent.com/Lala-Lun/BiliBili-jb/main/js/BiliBili.Modified.response.js",
+			"icons": [
 				"https://raw.githubusercontent.com/ClydeTime/BiliBili/main/database/icon_Avatar.png",
 				"https://raw.githubusercontent.com/ClydeTime/BiliBili/main/database/icon_Avatar.png"
 			],
-			"descs_html":
-			[
+			"descs_html": [
 				"依次选择皮肤、加载动画、是否修改大会员等",
 				"选择完成后记得点击此页面底端右下角的\"保存\"。"
 			],
-			"keys":
-			[
+			"keys": [
 				"@BiliBili.Modified.Settings.Skin",
 				"@BiliBili.Modified.Settings.Private"
 			],
-			"settings":
-			[
+			"settings": [
 				{
 					"id": "@BiliBili.Modified.Settings.Switch",
 					"name": "总功能开关",
@@ -82,13 +73,11 @@
 				{
 					"id": "@BiliBili.Modified.Settings.Skin.user_equip",
 					"name": "皮肤",
-					"val":
-					[
+					"val": [
 						"1682863365001"
 					],
 					"type": "radios",
-					"items":
-					[
+					"items": [
 						{
 							"key": "2529",
 							"label": "初音未来-日版"
@@ -208,19 +197,21 @@
 						{
 							"key": "1683518214001",
 							"label": "蜜桃猫情侣篇"
+						},
+						{
+							"key": "71604",
+							"label": "某科学的超电磁炮T"
 						}
 					]
 				},
 				{
 					"id": "@BiliBili.Modified.Settings.Skin.load_equip",
 					"name": "加载动画",
-					"val":
-					[
+					"val": [
 						"32263"
 					],
 					"type": "radios",
-					"items":
-					[
+					"items": [
 						{
 							"key": "2531",
 							"label": "初音未来13周年"
@@ -252,6 +243,10 @@
 						{
 							"key": "1680280135001",
 							"label": "幻想乡的日常 第1弹"
+						},
+						{
+							"key": "56731",
+							"label": "某科学的超电磁炮T"
 						}
 					]
 				},
